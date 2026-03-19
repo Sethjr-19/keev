@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "name": "Keev Homes & Apartments",
+    "tagline": "Premium Comfort. Unmatched Luxury in Port Harcourt.",
+    "location": "Suncity Estate, phase 1 Aeroplane drive, Port Harcourt, 500101, Rivers.",
+    "phone": "0803 667 6293",
+    "whatsapp": "+2348036676293",
+    "rating": "4.9 Stars (23 Reviews)"
+  },
+  "inventory": [
+    {
+      "id": "studio",
+      "title": "The Executive Studio",
+      "amenities": ["Starlink WiFi", "24/7 Power", "PS5"]
+    },
+    {
+      "id": "2br",
+      "title": "Signature 2-Bedroom",
+      "amenities": ["Starlink WiFi", "24/7 Power", "PS5"]
+    },
+    {
+      "id": "4br",
+      "title": "Grand 4-Bedroom Duplex",
+      "amenities": ["Starlink WiFi", "24/7 Power", "PS5"]
+    }
+  ]
+}
